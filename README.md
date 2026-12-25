@@ -1,26 +1,66 @@
-# Filip Plass
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
+  <img src="assets/banner-light.svg" alt="Filip Plass – software developer from Liberec, Czechia" width="100%">
+</picture>
 
-Software developer from Liberec, Czechia. I build internal applications for companies and websites for
-tradespeople and small businesses – from design and development to deployment and running them on my own
-server.
+<p align="center">
+  <a href="https://filipplass.cz"><img src="https://img.shields.io/badge/filipplass.cz-14B8A6?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website"></a>
+  <a href="https://www.linkedin.com/in/filip-plass-5167b0241/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="mailto:filipplass@gmail.com"><img src="https://img.shields.io/badge/filipplass@gmail.com-1F2937?style=for-the-badge&logo=gmail&logoColor=white" alt="E-mail"></a>
+</p>
 
-[filipplass.cz](https://filipplass.cz) · [LinkedIn](https://www.linkedin.com/in/filip-plass-5167b0241/) · [filipplass@gmail.com](mailto:filipplass@gmail.com)
+I build internal applications that save companies time and websites for tradespeople and small businesses –
+from the first conversation through design and development to deployment and running them on my own server.
 
 ## Projects
 
-| Project | What it is | Stack |
-| --- | --- | --- |
-| **VRT-TECH** | Internal system for a well and geothermal drilling company: jobs from inquiry to invoice, map, drilling rig scheduling, technical reports, warehouse | Django, React, PostgreSQL |
-| **Hydrogeological report generator** | Turns a land parcel number into an expert report on stormwater infiltration or treated wastewater discharge. Pulls data from the Czech cadastre, terrain model, geological and water GIS services and ERA5-Land climate data, sizes the soakaway to the Czech standard and outputs Word and PDF | Django, React, PostgreSQL / PostGIS |
-| **[JAVIM](https://ja-vim.com)** | Website of an electrical contractor and shop in Hlinsko | Next.js, Directus |
-| **[Truhlářství Coufal](https://kuchynecoufal.cz)** | Website of a joinery – custom kitchens and furniture | Next.js, Directus |
-| **[Kontejnery Coufal](https://github.com/filplas018/kontejnery-coufal-web)** | Website for skip hire and earthworks (coming soon) | Next.js, Directus |
-| **[filipplass.cz](https://github.com/filplas018/filipplass-web)** | My own website | Next.js, Directus |
-
-The websites are built on my template [launchpad-web-template](https://github.com/filplas018/launchpad-web-template):
-Next.js and Directus with an optional FastAPI backend, PostgreSQL, Docker, deployment via GitHub Actions behind
-Caddy, and encrypted backups to Cloudflare R2.
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="assets/vrttech.jpg" alt="Drilling rig at night" width="100%">
+      <h3>VRT-TECH</h3>
+      <p>Internal system for a well and geothermal drilling company: jobs from inquiry to invoice, map, drilling rig scheduling, technical reports and warehouse.</p>
+      <p><code>Django</code> <code>React</code> <code>PostgreSQL</code></p>
+    </td>
+    <td width="50%" valign="top">
+      <img src="assets/report-generator.jpg" alt="Topographic map" width="100%">
+      <h3>Hydrogeological report generator</h3>
+      <p>Turns a land parcel number into an expert report on stormwater infiltration. Pulls cadastre, terrain, geological, water and climate data, sizes the soakaway to the Czech standard and outputs Word and PDF.</p>
+      <p><code>Django</code> <code>React</code> <code>PostGIS</code></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://ja-vim.com"><img src="assets/javim.jpg" alt="JAVIM website" width="100%"></a>
+      <h3><a href="https://ja-vim.com">JAVIM</a></h3>
+      <p>Website of an electrical contractor and shop in Hlinsko, with a background video and promo banners.</p>
+      <p><code>Next.js</code> <code>Directus</code> <code>Docker</code></p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://kuchynecoufal.cz"><img src="assets/coufal.jpg" alt="Truhlářství Coufal website" width="100%"></a>
+      <h3><a href="https://kuchynecoufal.cz">Truhlářství Coufal</a></h3>
+      <p>Website of a joinery making custom kitchens and furniture, with a photo gallery.</p>
+      <p><code>Next.js</code> <code>Directus</code> <code>Docker</code></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/filplas018/kontejnery-coufal-web"><img src="assets/kontejnery.jpg" alt="Kontejnery Coufal website" width="100%"></a>
+      <h3><a href="https://github.com/filplas018/kontejnery-coufal-web">Kontejnery Coufal</a></h3>
+      <p>Website for skip hire, earthworks and haulage – coming soon.</p>
+      <p><code>Next.js</code> <code>Directus</code> <code>Docker</code></p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://filipplass.cz"><img src="assets/filipplass.jpg" alt="filipplass.cz website" width="100%"></a>
+      <h3><a href="https://filipplass.cz">filipplass.cz</a></h3>
+      <p>My own website – services, references and a blog about public geodata.</p>
+      <p><code>Next.js</code> <code>Directus</code> <code>Docker</code></p>
+    </td>
+  </tr>
+</table>
 
 ## Stack
 
-TypeScript · React · Next.js · Python · Django · FastAPI · PostgreSQL / PostGIS · Docker · GitHub Actions · C# / .NET
+<p>
+  <img src="https://skillicons.dev/icons?i=ts,react,nextjs,tailwind,python,django,fastapi,postgres,docker,githubactions,cs,dotnet&perline=12" alt="TypeScript, React, Next.js, Tailwind CSS, Python, Django, FastAPI, PostgreSQL, Docker, GitHub Actions, C#, .NET">
+</p>
